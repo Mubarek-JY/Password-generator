@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Password Generator App</h1>
+    <label for="howLong">Length: </label>
+    <input type="number" id="howLong" min="1"><br><br>
+    <p>Include:</p>
+    <input type="checkbox" name="include" id="small">
+    <label for="small">Small letters</label><br>
+    <input type="checkbox" name="include" id="capital">
+    <label for="capital">Capital letters</label><br>
+    <input type="checkbox" name="include" id="number">
+    <label for="number">Numbers</label><br>
+    <input type="checkbox" name="include" id="symbol">
+    <label for="symbol">Symbols</label><br>
+    <p id="generatedPassword"><i>You'll see the generated password here</i></p>
+    <button id="generate" onclick="psdGenerator()">Generate</button>
+    
+    <script src="index.js"></script>
+</body>
+</html>
